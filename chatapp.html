@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alina Schalk | Projekt: ChatApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <!--Damit Sidebar und Hauptinhalt nicht übereinander liegen und Sidebar links bleibt -->
+    <div class="page-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <a href="index.html"><img src="img/logo.svg" alt="Logo"></a>
+                </div>
+                <label for="menu-toggle" class="burger-button">Menu ☰</label>
+            </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="index.html">Start</a></li>
+                    <li><a href="projekte.html">Projekte</a></li>
+                    <li><a href="about.html">Über mich</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="project-main">
+
+            <h1>Android Chatapp</h1>
+
+            <section class="project-content">
+                <article class="tile">
+                    <h2>Das Projekt</h2>
+                    <p>Im Rahmen meines Studiums habe ich in Zusammenarbeit mit einem Kommilitonen eine moderne
+                        Android-Chat-Anwendung entwickelt.</p>
+                    <img src="img/ChattApp_Mockup.svg" class="full-view"
+                        alt="Mockup der Android Chat-App auf einem Smartphone">
+                </article>
+                <section class="glass-box">
+                    <section class="tile">
+                        <h2>Kernfunktionen & Highlights</h2>
+                        <ul>
+                            <li><strong>Echtzeit-Kommunikation:</strong> Stabile WebSocket-Verbindungen für
+                                verzögerungsfreien
+                                Austausch.</li>
+                            <li><strong>Intelligente Raumverwaltung:</strong> Erstellen und Filtern von Räumen mit
+                                spezifischen
+                                Attributen.</li>
+                            <li><strong>GPS-Integration:</strong> Standortfreigabe mit dynamischer Distanzberechnung.
+                            </li>
+                            <li><strong>Optimiertes Benachrichtigungssystem:</strong> Inklusive „Direct Reply“-Funktion.
+                            </li>
+                            <li><strong>UX/UI:</strong> Unterstützung für Dark/Light-Theme und persistente
+                                Benutzereinstellungen.</li>
+                        </ul>
+                    </section>
+                </section>
+
+                <section class="glass-box">
+                    <section class="tile">
+                        <h2>Erworbene Kompetenzen</h2>
+                        <p>Durch dieses Projekt konnte ich meine Fähigkeiten in folgenden Bereichen vertiefen:</p>
+                        <ul>
+                            <li>Projekt-Setup & Android Basics</li>
+                            <li>Lifecycle, ViewModel & State Management</li>
+                            <li>HTTP mit Ktor & WebSockets</li>
+                            <li>Kamera, GPS & Permissions</li>
+                        </ul>
+                    </section>
+                </section>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Alina Schalk</p>
+        <p><a href="mailto:alina.schalk@stud.hs-flensburg.de">alina.schalk@stud.hs-flensburg.de</a></p>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+                <li><a href="dokumentation.html">Projektdokumentation</a></li>
+
+            </ul>
+
+        </nav>
+    </footer>
+
+</body>
+
+</html>

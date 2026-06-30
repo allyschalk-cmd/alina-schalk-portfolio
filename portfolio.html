@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alina Schalk | Projekt: Portfolio Webseite</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <!--Damit Sidebar und Hauptinhalt nicht übereinander liegen und Sidebar links bleibt -->
+    <div class="page-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <a href="index.html"><img src="img/logo.svg" alt="Logo"></a>
+                </div>
+                <label for="menu-toggle" class="burger-button">Menu ☰</label>
+            </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="index.html">Start</a></li>
+                    <li><a href="projekte.html">Projekte</a></li>
+                    <li><a href="about.html">Über mich</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <main id="project-main">
+
+            <h1>Portfolio Webseite</h1>
+            <section class="glass-box">
+                <div class="project-wrapper">
+
+                    <img src="img/Mockup_Webseite.svg" class="full-view" alt="Mockup der Portfolio Webseite">
+                    <div class="intro-text">
+                        <p>Im Rahmen meines Studiums, arbeite ich an der Umsetzung meiner eigenen Webseite. Das Projekt
+                            zeigt
+                            die
+                            konzeptionelle Entwicklung und technische Realisierung einer modernen, barrierefreien
+                            Webseite.
+                            Der Fokus liegt dabei auf einen "Mobile-First" Ansatz und einer sauberen Trennung von
+                            Inhalt,
+                            Präsentation und Verhalten ohne Einsatz von CSS-Frameworks.</p>
+                    </div>
+
+                </div>
+            </section>
+            <section class="project-content">
+                <article class="tile">
+                    <h2>Konzeption & Zielsetzung</h2>
+                    <p>Ich habe zuerst mich an die Konzeption der Style Tiles für die Webseite gesetzt. Wir sollten
+                        möglichst unterschiedliche Designs ausarbeiten. Ich habe mich am Ende für letzteres entschieden
+                        und umgesetzt.</p>
+                    <section class="img-comparison">
+                        <figure class="project-image">
+                            <img src="img/Style_Tile_1.png" class="hover" alt="Style Tile 1 der Webseite">
+                            <figcaption>Style Tile grün</figcaption>
+                        </figure>
+
+                        <figure class="project-image">
+                            <img src="img/Style_Tile_2.png" class="hover" alt="Style Tile 2 der Webseite">
+                            <figcaption>Style Tile maritim</figcaption>
+                        </figure>
+
+                        <figure class="project-image">
+                            <img src="img/Style_Tile_3.png" class="hover" alt="Style Tile 3 der Webseite">
+                            <figcaption>Style Tile modern</figcaption>
+                        </figure>
+                    </section>
+
+                    <section class="glass-box">
+                        <h2>Technische Highlights</h2>
+                        <div class="blog-text">
+                            <ul>
+                                <li><strong>Mobile First:</strong> Optimiertes Design für alle Endgeräte.</li>
+                                <li><strong>Barrierefreiheit:</strong> Umsetzung nach aktuellen Standards für maximale
+                                    Inklusion.
+                                </li>
+                                <li><strong>Semantisches HTML5:</strong> Strukturierte Daten für bessere Auffindbarkeit
+                                    und Nutzbarkeit.
+                                </li>
+                                <li><strong>CSS-Grid:</strong> Responsives Layout-System für flexibles Design.</li>
+                            </ul>
+                        </div>
+                    </section>
+                </article>
+
+                <section class="tile">
+                    <h2>Design</h2>
+                    <p>Der Fokus liegt auf einem modernen, reponsiven Design. Bei meinem Design Prozess steht die
+                        funktionale Ästhetik im Vordergrund. Jedes Element auf dieser Webseite wurde bewusst gewählt, um
+                        die Balance zwischen Code und Gestaltung zu halten. Das Ziel: Eine barrierefreie digitale
+                        Umgebung, die durch Klarheit besticht und sich nahtlos an jede Bildschirmgröße anpasst – von der
+                        Konzeption bis zur letzten Zeile CSS.</p>
+
+                    <p>Das fertige Endergebnis, sowohl in Mobile als auch Desktop Ansicht:</p>
+
+                    <section class="img-comparison">
+                        <figure class="project-image">
+                            <img src="img/Screenshot_1.jpg" class="full-view-comp"
+                                alt=" Screenshot der Startseite der Webseite in Mobile Ansicht">
+                            <figcaption>Mobile Ansicht</figcaption>
+                        </figure>
+
+                        <figure class="project-image">
+                            <img src="img/Screenshot_3.jpg" class="full-view-comp"
+                                alt="Screenshot der Projektseite der Webseite in Mobile Ansicht">
+                            <figcaption>Mobile Ansicht Projekt Seite</figcaption>
+                        </figure>
+
+                        <figure class="project-image">
+                            <img src="img/Screenshot_2.jpg" class="full-view-quer"
+                                alt="Screenshot der About Seite der Webseite in Desktop Ansicht">
+                            <figcaption>Desktop Ansicht About Seite</figcaption>
+                        </figure>
+                    </section>
+                    <section class="glass-box">
+                        <h2>Logo</h2>
+                        <div class="project-wrapper">
+                            <div class="logo-text">
+                                <img src="img/logo.svg" alt="Alina Schalk Logo AS">
+                                <p>Außerdem habe ich auch an der Konzeption eines eigenen Logos gearbeitet. Die
+                                    Initialen AS
+                                    stehen
+                                    für meinen Namen Alina Schalk und geben ein gutes grafisches Kürzel. Die klare,
+                                    geometrische
+                                    Formgebung meines Logos spiegelt ein funktionales Design, das durch
+                                    technische Klarheit überzeugt und den Inhalt in den Fokus stellt wider.</p>
+                            </div>
+                        </div>
+                    </section>
+                </section>
+            </section>
+        </main>
+    </div>
+    <footer>
+        <p>&copy; 2026 Alina Schalk</p>
+        <p><a href="mailto:alina.schalk@stud.hs-flensburg.de">alina.schalk@stud.hs-flensburg.de</a></p>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+                <li><a href="dokumentation.html">Projektdokumentation</a></li>
+
+            </ul>
+
+        </nav>
+    </footer>
+</body>
+
+</html>

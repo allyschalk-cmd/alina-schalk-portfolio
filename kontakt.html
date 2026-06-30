@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alina Schalk | About Me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <!--Damit Sidebar und Hauptinhalt nicht übereinander liegen und Sidebar links bleibt -->
+    <div class="page-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <a href="index.html"><img src="img/logo.svg" alt="Logo"></a>
+                </div>
+                <label for="menu-toggle" class="burger-button">Menu ☰</label>
+            </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="index.html">Start</a></li>
+                    <li><a href="projekte.html">Projekte</a></li>
+                    <li><a href="about.html">Über mich</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <div class="contact-hero">
+                <h1>Kontakt</h1>
+                <p>Lasst eine Nachricht oder ein Feedback für mich da.</p>
+            </div>
+
+
+            <form action="https://mi.hs-flensburg.de/echo.php" method="POST" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-Mail-Adresse</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Deine Nachricht</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit">Nachricht senden</button>
+            </form>
+        </main>
+    </div>
+    <footer>
+        <p>&copy; 2026 Alina Schalk</p>
+        <p><a href="mailto:alina.schalk@stud.hs-flensburg.de">alina.schalk@stud.hs-flensburg.de</a></p>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+                <li><a href="dokumentation.html">Projektdokumentation</a></li>
+
+            </ul>
+
+        </nav>
+    </footer>

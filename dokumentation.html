@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alina Schalk | Dokumentation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <a href="index.html"><img src="img/logo.svg" alt="Logo"></a>
+                </div>
+                <label for="menu-toggle" class="burger-button">Menu ☰</label>
+            </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="index.html">Start</a></li>
+                    <li><a href="projekte.html">Projekte</a></li>
+                    <li><a href="about.html">Über mich</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </aside>
+        <main class="main-content">
+            <h1>Dokumentation</h1>
+
+            <p>Alina Schalk</p>
+            <p>Frontend Design SoSe26</p>
+            <P>Alsc5349 | 770037 </P>
+            <p><a href="mailto:alina.schalk@stud.hs-flensburg.de">alina.schalk@stud.hs-flensburg.de</a></p>
+
+            <h2>Einleitung und Zielsetzung</h2>
+            <p> Die Website soll ein Portfolio als zentralen digitalen Knotenpunkt meiner Arbeit dienen. Sie soll
+                meine Programmier- und Designfähigkeiten direkt „in Aktion“ durch ein innovatives,
+                responsives Frontend unter Beweis stellen. Dabei soll die Webseite Vertrauen und
+                Professionalität vermitteln und gleichzeitig meine persönliche Note widerspiegeln.
+                Ich möchte die Webseite als Portfolio nutzen zur Etablierung eines Personal Brandings.
+                Dadurch möchte ich erreichen, meine Skills direkt zur Schau stellen zu können, meine
+                Werke zu präsentieren und bei potenziellen Arbeitgebern oder Kunden den Berufseinstieg nach oder während
+                des
+                Studiums zu erleichtern.
+            </p>
+
+            <h2> Konzeption und Design</h2>
+            <p>Ich habe mich bei der Webseite für ein dunkles Thema entschieden mit violetten und blauen Akzenten, da
+                ich
+                finde, dass es modern ausieht und meine Persönlichkeit widerspiegelt. Blau wird häufig mit Vertrauen und
+                Professionalität assoziiert, während das Violett Kreativität und Inspiration ausstrahlen soll. Die
+                Farben
+                erzeugen auf dem dunklen Hintergrund Lebendigkeit, die den Nutzer aufmerksam machen soll. Das moderne
+                Gradient habe ich zum Teil selbst entworfen, da ich einen modernen Hintergrund haben wollte, der am
+                liebsten
+                auch von mir selbst kommt. Die Farbwahl soll zu dem meine Zielsetzung der funktionalen Ästhetik treffen.
+            </p>
+
+            <p>Bei den Style Tiles, habe ich mich für drei unterschiedliche Themen entschieden. Ein helles grünes und
+                modernes Thema, was Ruhe und Professionalität erzeugen sollte. Ein helle maritimes, was meine Herkunft
+                und
+                Standort im Norden widergibt und ein dunkles modernes Design, für das ich mich letztendlich entschieden
+                habe.</p>
+
+            <article class="tile">
+                <section class="img-comparison-doku">
+                    <figure class="project-image">
+                        <img src="img/Style_Tile_1.png" class="hover" alt="Style Tile 1 der Webseite">
+                        <figcaption>Style Tile grün</figcaption>
+                    </figure>
+
+                    <figure class="project-image">
+                        <img src="img/Style_Tile_2.png" class="hover" alt="Style Tile 2 der Webseite">
+                        <figcaption>Style Tile maritim</figcaption>
+                    </figure>
+
+                    <figure class="project-image">
+                        <img src="img/Style_Tile_3.png" class="hover" alt="Style Tile 3 der Webseite">
+                        <figcaption>Style Tile modern</figcaption>
+                    </figure>
+                </section>
+            </article>
+
+            <p> Bei dem ersten Style Tile habe ich mich für Grüntöne und einem dunklen Blau entschieden. Die Fonts sind
+                Baskerville und Inter.</p>
+            <p>Beim zweiten Style Tile lag der Fokus auf einer maritimen, hellen Farbpalette, um eine vertrauensvolle
+                und
+                ruhige Athmosphäre zu erzeugen und meinen Standort im Norden wigerzuspiegeln. Ich fand die Fonts
+                Federant
+                und Playball passen gut zu dem maritimen Thema.</p>
+
+            <p>Während der Konzeptionsphase entschied ich mich jedoch bewusst für den Wechsel zu einem dunklen Design
+                mit
+                blauen und violetten Akzenten. Die dunklen Farben ermöglichen einen stärkeren Kontrast für die
+                präsentierten
+                Projekte und Bereiche mit den hellen Farben im Hintergrund kommen mehr zur Geltung. Die Farbakzente habe
+                ich
+                gewählt, da sie dynamischer und morderner wirken als die Blau und Beige Töne. Die Fonts, die ich benutzt
+                habe sind Playfair Display für Überschriften und Fira Mono für den Text.</p>
+
+            <p> Damit ich sicherstellen kann, dass die Elemente auf den verschiedeneen Unterseiten konsistent wirken,
+                habe
+                ich mit einem Grid bzw. Kachelsystem gearbeitet.
+            </p>
+
+            <h2>Technische Umsetzung</h2>
+            <p>Um eine optimale Darstellung der Projektkacheln auf verschiedenen Endgeräten zu gewährleisten, ahbe ich
+                das
+                CSS-Grid Layout in Kombination mit einer Media Query eingesetzt. Da die Webseite einen Mobile First
+                Ansatz
+                hat, steht die mobile Darstellung im Fokus, während die Elemente für größere Bildschirme im Media Query
+                angepasst wurden. Auf größeren Bildschirmen, ab einer Breite von 768px, werden die Projekte in einem
+                zweispaltigen Raster angeordnet. Zudem habe ich durch die Anpassung der gap-Eigenschaft
+                sichergestellt, dass auch auf kleineren Displays genügend Whitespace erhalten bleibt, ohne dass die
+                Elemente
+                über den Bildschirmrand hinauswachsen. Ich habe bewusst drauf geachtet möglichst alle größen in festen
+                Einheiten, statt Prozenten anzugeben. Hauptsächlich sind die Größen in rem angegeben.
+            </p>
+            <dl>
+                <dt>Semantisches HTML</dt>
+                <dd>Ich habe semantische Tags wie nav, main, section und footer genutzt, da dies die Barrierefreiheit
+                    verbessern soll. </dd>
+                <dt>CSS-Layout</dt>
+                <dd>Um die Navigation horizontal auszurichten und eine gleichmäßige Verteilung der Abstände zwischen den
+                    Menüpunkten zu erreichen, habe ich display: flex mit justify-content: space-between eingesetzt.
+                </dd>
+                <dd>Für das Gesamtlayout der Seite habe ich das CSS Grid genutzt. Im @media (min-width: 768px)-Block
+                    definiere
+                    ich grid-template-columns: 250px 1fr; im .page-wrapper. Das ermöglicht eine stabile Trennung
+                    zwischen
+                    der Navigations-Sidebar und dem Inhaltsbereich.</dd>
+                <dt> Responsives Webdesign</dt>
+                <dd>Das Design folgt einem Mobile First-Ansatz mit einer Anpassung für größere Endgeräte. Bei einer
+                    Viewport-Breite von unter 768px wird die Sidebar mittels display: none und dem Ausblenden des Menüs
+                    in
+                    ein schmales, platzsparendes Format überführt, während das Grid-Layout auf eine einspaltige Struktur
+                    flex-direction: column wechselt.</dd>
+                <dt>Glassmorphism-Effekt</dt>
+                <dd>Um eine moderne Optik zu erzielen, habe ich den backdrop-filter: blur(15px) auf
+                    .glass-box-Elementen eingesetzt. Ein aufgetretenes Problem war die fehlende Unterstützung in einigen
+                    Browsern, die ich durch die Angabe von -webkit-backdrop-filter für Safari-Kompatibilität
+                    gelöst habe.</dd>
+                <dt>Problemlösung - Reflexion</dt>
+                <dd>Die Verwendung von !important bei .full-view war eine bewusste Notlösung, um die
+                    Standard-Formatierung
+                    der Bilder in der Galerie zu überschreiben, da die Vererbung der .project-gallery Klasse die
+                    object-fit Eigenschaften sonst nicht korrekt angewendet hätte. Für ein saubereres CSS wäre hier eine
+                    höhere Spezifität der Selektoren vorzuziehen gewesen.</dd>
+            </dl>
+
+            <h2>Projekttagebuch</h2>
+            <dl>
+                <dt>Phase: 1: Konzeption</dt>
+                <figure class="project-image">
+                    <img src="img/Style_Tile_3.png" class="hover" alt="Style Tile 3 der Webseite">
+                    <figcaption>Style Tile modern</figcaption>
+                </figure>
+                <dd>Erstellung der Style Tiles. Statt dem hellen Design mit den hellen Farben, habe ich mich für das
+                    dunkle
+                    Design mit modernen Elementen und Farbakzenten entschieden.</dd>
+                <dt>Phase 2: Aufbau des HTMLs</dt>
+                <dd> Ich habe zuerst das reine HTML umgesetzt, bevor ich mich ans CSS gemacht habe. Dafür habe ich mir
+                    Bilder und Texte bereitgelegt und das HTML als erstes umgesetzt.</dd>
+
+                <img src="img/Screenshot_HTML.png" full-view>
+                <dt>Phase 3: CSS</dt>
+
+                <section class="img-comparison-doku">
+                    <img src="img/Screenshot_5.png" full-view>
+                    <img src="img/Screenshot_4.png" full-view>
+                </section>
+
+                <section class="img-comparison-doku">
+                    <img src="img/Screenshot_6.png" class="full-view">
+                    <img src="img/Screenshot_7.png" full-view>
+                </section>
+                <dd>Definition der CSS-Basis (:root, body, Grid-Struktur). Komplexität der Sidebar-Positionierung
+                    umgesetzt
+                    durch Nutzung vondisplay: grid auf dem page-wrapper, um die Sidebar fix zu verankern. </dd>
+                <dt>Phase 4: Integration Glassmorphism-Effekte</dt>
+                <dd>Die backdrop-filter-Eigenschaft erfordert für Safari -webkit--Präfixe, um konsistent zu
+                    funktionieren.
+                </dd>
+                <dt>Phase 5: Responsivität</dt>
+                <dd>Implementierung der Media Querys für Desktop Ansichten. Einsatz der burger-button-Logik über das
+                    Checkbox Hack Prinzip.</dd>
+                <dt>Phase 6: Kontaktformulare und Feinschliff</dt>
+                <dd>Ich habe das Kontaktformular umgesetzt und Buttons, sowie Textunterschriften eingefügt.</dd>
+
+            </dl>
+        </main>
+    </div>
+    <footer>
+        <p>&copy; 2026 Alina Schalk</p>
+        <p><a href="mailto:alina.schalk@stud.hs-flensburg.de">alina.schalk@stud.hs-flensburg.de</a></p>
+
+        <nav>
+
+            <ul>
+
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="datenschutz.html">Datenschutzerklärung</a></li>
+                <li><a href="dokumentation.html">Projektdokumentation</a></li>
+
+            </ul>
+
+        </nav>
+    </footer>
+</body>
+
+</html>
